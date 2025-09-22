@@ -1,0 +1,5 @@
+{
+  "name": "Crypto Dashboard",
+  "description": "A dashboard to display live cryptocurrency market data from the CoinGecko API, featuring an overview of all coins and a highlights section for top performers and trending assets.",
+  "requestFramePermissions": []
+}
